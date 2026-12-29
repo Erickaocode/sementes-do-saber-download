@@ -1,0 +1,22 @@
+:root {
+  --space-3xs: 2px; --space-2xs: 4px; --space-xs: 8px; --space-sm: 12px; --space-md: 16px; --space-lg: 24px; --space-xl: 40px; --space-2xl: 64px; --space-3xl: 96px; --space-4xl: 144px;
+  --text-xs: 0.75rem; --text-sm: 0.875rem; --text-md: 1rem; --text-lg: 1.2rem; --text-xl: 1.44rem; --text-2xl: 1.728rem; --text-3xl: 2.074rem; --text-4xl: 2.488rem;
+  --text-display-s: 1.728rem; --text-display: 2.488rem; --text-section: 1.44rem; --text-title: 1rem; --text-lead: 1rem;
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1); --ease-in: cubic-bezier(0.7, 0, 0.84, 0); --ease-in-out: cubic-bezier(0.65, 0, 0.35, 1); --ease-broto: cubic-bezier(0.34, 1.56, 0.64, 1);
+  --dur-micro: 120ms; --dur-short: 220ms; --dur-long: 420ms;
+  --color-error: oklch(52% 0.19 27); --color-success: oklch(50% 0.12 150);
+  --container: 1240px; --gutter: 40px; --gap-columns: 32px; --section-gap-s: 120px; --section-gap: 144px; --section-gap-l: 176px;
+  --z-base: 1; --z-raised: 10; --z-dropdown: 100; --z-sticky: 200; --z-sticky-nav: 300; --z-modal: 400; --z-toast: 500; --z-tooltip: 600;
+  /* cores e fontes do site sementes-do-saber.vercel.app */
+  --color-paper: #f7f2e6; --color-paper-2: #fffdf6; --color-paper-3: #e9e2d0;
+  --color-ink: #2b2b26; --color-ink-2: #1f4e45; --color-muted: #5a564c;
+  --color-rule: #d8cfb8;
+  --color-accent: #1f4e45; --color-accent-hover: #2e6e5e; --color-accent-ink: #fffdf6; --color-focus: #1f4e45;
+  --color-topo: #1f4e45; --color-topo-ink: #f7f2e6; --color-topo-quieto: #c6d6cd; --color-topo-hover: #2e6e5e; --color-topo-linha: #45746a; --color-topo-luz: #2a5f52; --color-topo-fundo: #163d35;
+  --color-dourado: #d9a94a; --color-dourado-hover: #e8bf6b; --color-dourado-ink: #2b2b26;
+  --color-familia: #dcebdc; --color-profissional: #f3e2b9; --color-neutra: #e9e2d0; --color-erro-fundo: #f8dfd8;
+  --color-poco: #efe8d7; --color-balao: #fffdf6; --color-repasse: #8fb3a4;
+  --font-display: "Playfair Display", Georgia, serif; --font-body: "Poppins", system-ui, sans-serif; --font-frase: "Dancing Script", cursive;
+  --display-weight: 600; --radius-card: 8px; --radius-folha: 20px; --radius-balao: 16px; --radius-pill: 999px; --rule-hair: 1px;
+  --tracking-display: 0; --controle: 2.5rem;
+}

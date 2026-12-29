@@ -1,0 +1,64 @@
+/* Hallmark · shape: download page · genre: editorial · theme: brand · brand: Sementes do Saber (tokens.css do painel)
+ * paper: #f7f2e6 · field: #1f4e45 · accent: #d9a94a · display: Playfair Display · body: Poppins
+ * hero: a tela pousada na dobra, texto à esquerda · nav: none, one page and one action · footer: one line · signature: a tela real do programa sobre a dobra da faixa verde com o papel
+ * axes: light/high-contrast-serif/cool · posture: committed · contrast: pass · v2.0.0 */
+/* Hallmark · pre-emit critique: P4 H5 E4 S4 R5 V4 · weakest: S, four short sections because the visitor only downloads and installs */
+/* Hallmark · waive 44c · a tela do programa pousa sobre a dobra · a abertura acaba antes da dobra para os passos aparecerem, e a tela desce mais que o texto porque pousa no papel */
+/* Hallmark · waive 78 · os títulos usam a escala do programa · a página segue a escala de títulos do programa, que a pessoa vai abrir em seguida */
+/* Hallmark · dismissed 58 · 84 palavras numa tela, em três passos curtos lado a lado */
+/* Hallmark · dismissed 77 · quem chega só baixa e instala; mais seções atrasariam isso */
+@import url("./tokens.css");
+
+@font-face { font-family: "Playfair Display"; font-weight: 600; font-display: swap; src: url("fonts/playfairdisplay-600.woff2") format("woff2"); }
+@font-face { font-family: "Poppins"; font-weight: 400; font-display: swap; src: url("fonts/poppins-400.woff2") format("woff2"); }
+@font-face { font-family: "Poppins"; font-weight: 600; font-display: swap; src: url("fonts/poppins-600.woff2") format("woff2"); }
+
+*, *::before, *::after { box-sizing: border-box; }
+html, body { overflow-x: clip; }
+html { scrollbar-color: var(--color-ink-2) var(--color-poco); }
+::selection { background: var(--color-dourado); color: var(--color-dourado-ink); }
+body { margin: 0; background: var(--color-paper); color: var(--color-ink); font: 400 1.0625rem/1.65 var(--font-body); }
+h1, h2, h3, p, ol { margin: 0; }
+h1, h2 { font-family: var(--font-display); font-weight: var(--display-weight); line-height: 1.15; text-wrap: balance; overflow-wrap: break-word; min-width: 0; }
+h2 { color: var(--color-ink-2); font-size: 1.75rem; }
+h3 { font-size: 1.0625rem; font-weight: 600; line-height: 1.4; }
+strong { font-weight: 600; }
+p { max-width: 60ch; text-wrap: pretty; }
+img { display: block; max-width: 100%; height: auto; }
+.container { width: 100%; max-width: 1160px; margin-inline: auto; padding-inline: var(--space-xl); }
+
+.topo { padding-block-start: var(--space-lg); background: var(--color-topo); color: var(--color-topo-ink); }
+
+/* A faixa verde acaba no meio da tela do programa, que pousa no papel. */
+.abertura { background: linear-gradient(var(--color-topo) calc(100% - 72px), var(--color-paper) 0); color: var(--color-topo-ink); }
+.abertura__grade { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: var(--space-xl); align-items: end; padding-block-start: var(--space-xl); }
+.abertura__texto { align-self: center; padding-block-end: 112px; }
+.marca { display: flex; align-items: center; gap: var(--space-sm); font-family: var(--font-display); font-weight: var(--display-weight); font-size: 1.2rem; }
+.abertura h1 { margin-block: 0 var(--space-md); font-size: clamp(2.1rem, 4vw, 3.1rem); }
+.detalhe { color: var(--color-topo-quieto); font-size: 0.9375rem; }
+.tela { border-radius: var(--radius-card); box-shadow: 0 0 0 1px var(--color-topo-linha), 0 18px 40px -18px var(--color-topo-fundo); }
+
+.botao { display: inline-flex; align-items: center; justify-content: center; min-height: 56px; margin-block: var(--space-lg) var(--space-md); padding: var(--space-sm) var(--space-lg); border-radius: var(--radius-card); background: var(--color-dourado); color: var(--color-dourado-ink); font-weight: 600; font-size: 1.125rem; text-align: center; text-decoration: none; }
+.botao:hover { background: var(--color-dourado-hover); }
+.botao:active { transform: translateY(1px); }
+.botao:focus-visible { outline: 3px solid var(--color-topo-ink); outline-offset: 3px; }
+
+.conteudo { display: grid; gap: var(--space-3xl); padding-block: var(--space-3xl); }
+.passos { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--space-xl); margin-block-start: var(--space-lg); padding: 0; list-style: none; counter-reset: passo; }
+.passos li { counter-increment: passo; padding-block-start: var(--space-md); border-block-start: 2px solid var(--color-ink-2); }
+.passos li::before { content: counter(passo); display: block; color: var(--color-ink-2); font: var(--display-weight) 2.4rem/1.1 var(--font-display); font-variant-numeric: lining-nums; }
+.passos h3 { margin-block: var(--space-xs); }
+.par { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--space-xl); padding: var(--space-xl); border-radius: var(--radius-folha); background: var(--color-poco); }
+.par h2 { margin-block-end: var(--space-sm); font-size: 1.4rem; }
+.rodape { padding-block: var(--space-lg); background: var(--color-topo); color: var(--color-topo-ink); }
+
+@media (max-width: 860px) {
+  .abertura__grade, .passos, .par { grid-template-columns: minmax(0, 1fr); }
+  .abertura__grade { gap: var(--space-lg); padding-block-start: var(--space-lg); }
+  .abertura__texto { padding-block-end: 0; }
+  .container { padding-inline: var(--space-md); }
+  .passos { gap: var(--space-lg); }
+  .conteudo { gap: var(--space-2xl); padding-block: var(--space-2xl); }
+  .par { padding: var(--space-lg); }
+}
+@media (max-width: 480px) { .botao { width: 100%; } }
